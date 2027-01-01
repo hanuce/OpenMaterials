@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+* text=auto eol=lf
+# Model ve sözcük dosyaları bayt bayt aynı kalır
+*.bin -text
+modeller/*.txt -text
+*.ogg binary
+*.jpg binary

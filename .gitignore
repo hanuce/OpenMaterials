@@ -1,0 +1,5 @@
+# Özgün modeller (Hugging Face'ten indirilir) ve Python ortamı
+modeller/indirilen/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
