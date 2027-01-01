@@ -1,5 +1,7 @@
 # Model dosyalarının kaynağı ve lisansı
 
+Bu klasördeki `LICENSE` (MIT) yalnız `.py` betikleri içindir. Model ve sözcük dosyalarının lisansı aşağıdadır.
+
 | Dosya | Kaynak | Lisans | Yapılan değişiklik |
 |---|---|---|---|
 | `berturk-*` | [dbmdz/bert-base-turkish-cased](https://huggingface.co/dbmdz/bert-base-turkish-cased) | MIT (`lisans/berturk-MIT.txt`) | ONNX int8'e çevrildi, 40 MB'lık parçalara bölündü |

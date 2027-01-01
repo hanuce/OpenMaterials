@@ -70,8 +70,10 @@ python modeller/genis.py modeller/indirilen/cc.tr.300.ilk120bin.vec
 
 ## Lisans ve kaynak
 
-- **Modeller ve sözcük listeleri** özgün sahiplerinin lisansıyla dağıtılır: [`modeller/LISANS.md`](modeller/LISANS.md)
-- **Ders verisi:**
+- **Defterler** (`VeriYZ/*.ipynb`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr), tam metni [`VeriYZ/LICENSE`](VeriYZ/LICENSE). Kaynak gösterilerek kullanılabilir, değiştirilebilir ve paylaşılabilir. Örnek: "hanuce (hanuce.com), CC BY 4.0"
+- **Betikler** (`modeller/*.py`): MIT, [`modeller/LICENSE`](modeller/LICENSE)
+- **Modeller ve sözcük listeleri** bu iki lisansın dışındadır, özgün sahiplerinin lisansıyla dağıtılır: [`modeller/LISANS.md`](modeller/LISANS.md)
+- **Ders verisi** (`VeriYZ/veri/`) de kendi lisansını taşır:
 
 | Dosya | Kaynak | Lisans |
 |---|---|---|
