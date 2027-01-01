@@ -1,0 +1,57 @@
+{
+  "fasttext": {
+    "sozcuk": "fasttext-sozcuk.txt",
+    "genis": "genis-sozcuk.txt"
+  },
+  "berturk": {
+    "tur": "bert",
+    "sozcuk": "berturk-sozcuk.txt",
+    "parcalar": [
+      "berturk-1.bin",
+      "berturk-2.bin",
+      "berturk-3.bin"
+    ],
+    "bayt": 111166207,
+    "esik": 0.83
+  },
+  "berturk-tumce": {
+    "tur": "bert",
+    "sozcuk": "berturk-tumce-sozcuk.txt",
+    "parcalar": [
+      "berturk-tumce-1.bin",
+      "berturk-tumce-2.bin",
+      "berturk-tumce-3.bin"
+    ],
+    "bayt": 111166207,
+    "esik": 0.38
+  },
+  "cosmos-bert": {
+    "tur": "bert",
+    "sozcuk": "cosmos-bert-sozcuk.txt",
+    "parcalar": [
+      "cosmos-bert-1.bin",
+      "cosmos-bert-2.bin",
+      "cosmos-bert-3.bin"
+    ],
+    "bayt": 111166208,
+    "esik": 0.83,
+    "kucuk": true
+  },
+  "cosmos-modernbert": {
+    "tur": "bert",
+    "sozcuk": "cosmos-modernbert-sozcuk.txt",
+    "parcalar": [
+      "cosmos-modernbert-1.bin",
+      "cosmos-modernbert-2.bin",
+      "cosmos-modernbert-3.bin",
+      "cosmos-modernbert-4.bin"
+    ],
+    "bayt": 149522866,
+    "esik": 0.82
+  },
+  "bilge": {
+    "tur": "yerel",
+    "adres": "http://127.0.0.1:8765",
+    "esik": 0.6
+  }
+}
